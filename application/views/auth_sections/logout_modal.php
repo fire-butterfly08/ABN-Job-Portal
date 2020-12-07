@@ -5,7 +5,7 @@
 
     <div class="modal-header">
         <h5 class="modal-title text-danger">
-            <i class="fas fa-sign-out-alt"></i>
+            <i class="fas fa-sign-out-alt mr-2"></i>
             <span>Log out</span>
         </h5>
         <button type="button" class="close" data-dismiss="modal" aria-label="Close">

@@ -1,12 +1,11 @@
-<!-- APPLICANT PROFILE DETAILS SECTION -->
+<!-- POST NEW JOB FORM SECTION -->
 <div class="container-fluid">
 <div class="container-md py-5">
     
-    <!-- HEADER OF CONTENT -->
+    <!-- FORM SECTION HEADER -->
     <div class="mb-4">
         <h1 class="font-weight-normal">Post new job</h1>
     </div>
-    <!-- END OF HEADER OF CONTENT -->
 
     <!-- ERROR ALERT BOX -->
     <div class="alert alert-danger alert-dismissible fade show my-4" role="alert">
@@ -15,7 +14,6 @@
             <span aria-hidden="true">&times;</span>
         </button>
     </div>
-    <!-- END OF ERROR ALERT BOX -->
 
     <!-- GENERAL INFORMATION FORM -->
     <form method="POST">
