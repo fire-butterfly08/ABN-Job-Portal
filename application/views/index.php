@@ -84,7 +84,7 @@
     <div class="row my-5">
         
         <?php
-            foreach ($recentPosts as $post) {
+            foreach ($posts as $post) {
                 $jobType = $post->jobType;
                 if ($jobType == 'Full Time') {
                     $jobTypeClass = 'success';
@@ -132,7 +132,7 @@
                     <div class="col-lg-6 my-2">
                         <div class="bg-white p-3 border d-flex flex-column h-100 justify-content-between">
                             
-                            <div class="d-flex mb-3">
+                            <div class="d-flex mb-3 mr-1">
             
                                 <!-- COMPANY LOGO -->
                                 <div class="company-logo mr-3 d-none d-sm-block">
