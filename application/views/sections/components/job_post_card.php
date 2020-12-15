@@ -35,13 +35,13 @@
 ?>
 
 <div class="col-lg-6 my-2">
-<div class="bg-white p-3 border d-flex flex-column h-100 justify-content-between">
+<div class="bg-white p-3 shadow d-flex flex-column h-100 justify-content-between">
     
     <div class="d-flex mb-3 mr-1">
 
         <!-- COMPANY LOGO -->
         <div class="company-logo mr-3 d-none d-sm-block">
-            <a href="<?php echo base_url() ?>companies/details/<?php $employerID ?>">
+            <a href="<?php echo base_url() ?>companies/details/<?php echo $employerID ?>">
                 <img class="border" src="<?php echo base_url() ?>public/img/job_logo_5.jpg" alt="">
             </a>
         </div>
@@ -63,19 +63,19 @@
                 
                 <!-- OFFERED SALARY -->
                 <div class="mr-3" title="Offered Salary: <?php echo $offeredSalary ?>">
-                    <i class="fas fa-money-bill-wave mr-1 text-danger"></i>
+                    <i class="fas fa-money-bill-wave mr-1"></i>
                     <span><?php echo $offeredSalary ?></span>
                 </div>
 
                 <!-- INDUSTRY TYPE -->
                 <div class="mr-3 text-capitalize" title="Industry Type: <?php echo $industryType ?>">
-                    <i class="fas fa-cog mr-1 text-danger"></i>
+                    <i class="fas fa-cog mr-1"></i>
                     <span><?php echo $industryType ?></span>
                 </div>
 
                 <!-- LOCATION -->
                 <div class="mr-3 text-capitalize" title="Location: <?php echo $location ?>">
-                    <i class="fas fa-map-marker-alt mr-1 text-danger"></i>
+                    <i class="fas fa-map-marker-alt mr-1"></i>
                     <span><?php echo $location ?></span>
                 </div>
                 
@@ -85,7 +85,7 @@
 
         <!-- JOB SUB-DETAILS -->
         <div class="text-right" title="Job Type: <?php echo $jobType ?>">
-            <span class="badge badge-<?php echo $jobTypeClass ?> p-2 text-uppercase">
+            <span class="badge border border-<?php echo $jobTypeClass ?> text-<?php echo $jobTypeClass ?> p-2 text-uppercase">
                 <i class="fas fa-user-tie mr-1"></i>
                 <span><?php echo $jobType ?></span>
             </span>
@@ -99,19 +99,19 @@
         <?php
             if ($this->session->userType == 'Job Seeker') {
                 echo '
-                    <button class="btn btn-outline-warning" data-toggle="tooltip" data-placement="top" title="Add to bookmark">
-                        <i class="fas fa-bookmark"></i>
+                    <button class="btn border border-warning text-warning" data-toggle="tooltip" data-placement="top" title="Add to bookmark">
+                        <i class="far fa-bookmark"></i>
                     </button>    
                 ';
             } else if ($this->session->userType == 'Employer' && $this->session->id == $employerID) {
                 echo '
-                    <a href="' . base_url() . 'auth/edit_post/' . $jobPostID . '" class="btn btn-outline-primary"  data-toggle="tooltip" data-placement="top" title="Edit Post">
+                    <a href="' . base_url() . 'auth/edit_post/' . $jobPostID . '" class="btn btn-info"  data-toggle="tooltip" data-placement="top" title="Edit Post">
                         <i class="fas fa-pen"></i>
                     </a>
                 ';
             }
         ?>
-        <a href="<?php base_url() ?>jobs/details/<?php echo $jobPostID ?>" class="btn btn-outline-secondary">View More</a>
+        <a href="<?php echo base_url() ?>jobs/details/<?php echo $jobPostID ?>" class="btn btn-secondary">View More</a>
     </div>
 
 </div>
