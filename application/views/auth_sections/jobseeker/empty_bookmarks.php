@@ -1,5 +1,4 @@
-
-<!-- APPLICANT PROFILE DETAILS SECTION -->
+<!-- EMPTY BOOKMARKS SECTION -->
 <div class="container-fluid">
 <div class="container-md py-5">
     
